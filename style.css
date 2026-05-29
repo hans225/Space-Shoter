@@ -1,0 +1,18 @@
+/* =============================================
+   STYLE UTAMA - Space Shooter
+   ============================================= */
+body {
+    margin: 0;
+    background: #050510;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+canvas {
+    display: block;
+    border: 1px solid #223;
+    box-shadow: 0 0 40px #00aaff44;
+}
